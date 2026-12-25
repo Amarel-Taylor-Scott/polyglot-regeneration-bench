@@ -1,0 +1,39 @@
+# polyglot-regeneration-bench
+
+> Controlled 9-cell blind zero-context single-factor polyglot ablation study and two-family blind visual judging harness. Standard library only.
+
+## Start here
+
+- [README.md](README.md): Experimental design, factor-isolated divergence table, two-family blind visual judging leaderboard, reproduction commands, and honest small-N scope caveats.
+- [LICENSE](LICENSE): MIT License (2026 Taylor Amarel / Teleion Labs).
+
+## Core findings
+
+- Factor-isolated divergence (36 unordered pairs across 9 blind cells): Programming Language (`mean 24.81`, `max 35.33`, `chroma 72.13`) > Human Language (`mean 8.12`, `max 14.79`, `chroma 17.31`, `2.01x` model chroma shift) > Model Family (`mean 5.97`, `chroma 8.61`).
+- Two-family blind visual judging (`Gemini Carbon High` + `Gemini Helium High` on anonymized `CAND-A..CAND-I`): `#1` German `flash` (`90.5/100`) and `#2` Simplified Chinese `flash` (`84.0/100`) beat English `Gemini Helium (Medium)` (`77.5`), English `Gemini Carbon (Medium)` (`71.0`), and English `flash` (`65.5`); `#9` Japanese `flash` (`50.5`, sky-seam artifact) yields a `40.0`-point Best-of-N spread within the same `flash + python` budget.
+- Rank correlations: Inter-Judge Spearman (`Carbon` vs `Helium`) = `0.400`; Blind Visual Mean vs Automated Pixel Score Spearman = `0.167`.
+
+## CLI commands
+
+- `polyglot-bench summary`: Print executive summary of sweep cells, factor-isolated divergence, and blind judging leaderboard.
+- `polyglot-bench factor-table`: Recompute all 36 pairwise divergences and 4 factor-isolated rows directly from `results/stochastic_sweep_receipt.json`.
+- `polyglot-bench unblind`: Recompute unblinded rankings, Best-of-N spreads, and Spearman correlations from `results/blind_judge/`.
+- `polyglot-bench verify`: Verify exact math parity, assets, all 9 generator scripts, and clean-room hygiene (0 local paths, 0 secrets, 0 PII, 0 em dashes).
+
+## Key modules and artifacts
+
+- `config/bench_grid.json`: Declarative NodeGrid Generation 1 holding all divergence weights, bounds, precision constants, and 9 study cell definitions.
+- `src/polyglot_bench/grid.py`: Grid loader, bounds validation, lifecycle `GridLedger`, and boundary auto-expansion.
+- `src/polyglot_bench/divergence.py`: Pure-stdlib pairwise multi-signal divergence and single-factor isolation aggregator.
+- `src/polyglot_bench/blind_judge.py`: Pure-stdlib tie-aware Spearman rank correlation, blind score unblinder, and Best-of-N spread calculator.
+- `src/polyglot_bench/cli.py`: Reproducible CLI (`summary`, `factor-table`, `unblind`, `verify`) and clean-room hygiene scanner.
+- `implementations/cells/S01..S09/gen.{py,cpp,js}`: All 9 sanitized blind zero-context generator scripts.
+- `results/stochastic_sweep_receipt.json`: Complete FFprobe, visual/audio metric, and 36-pair divergence receipt.
+- `results/blind_judge/`: `blind_key.json`, `judge_carbon.json`, `judge_helium.json`, and `unblinded_leaderboard.json`.
+- `assets/MASTER_STOCHASTIC_SWEEP_COMPARISON.png`, `assets/BLIND_BOARD_ALL.png`, and `assets/blind_cards/CAND-A..I.png`: Visual comparison and anonymized judging cards.
+- `tests/test_polyglot_bench.py`: Unit, reproducibility, AST conformance, and hygiene tests.
+
+## As data
+
+- `graph/items.jsonl`: Repository components and findings, one JSON object per line.
+- `graph/connections.jsonl`: Typed relationships between repository items.

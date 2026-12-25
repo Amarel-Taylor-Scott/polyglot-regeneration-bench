@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "polyglot-regeneration-bench"
+version = "0.1.0"
+description = "Controlled 9-cell blind zero-context single-factor polyglot ablation study and two-family blind visual judging harness. Standard library only."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Taylor Amarel (Teleion Labs)" }
+]
+keywords = ["evaluation", "benchmark", "multilingual", "polyglot", "visual-judge", "llm-reliability"]
+
+[project.scripts]
+polyglot-bench = "polyglot_bench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

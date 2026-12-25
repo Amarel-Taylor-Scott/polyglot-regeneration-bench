@@ -1,0 +1,88 @@
+{
+  "judge_family": "Gemini Carbon (High)",
+  "candidates": {
+    "CAND-A": {
+      "visual_craft": 85,
+      "fox_legibility": 93,
+      "lamp_reveal_impact": 83,
+      "composition_atmosphere": 89,
+      "overall": 88,
+      "reason": "Across t=0.5s–3.6s, a large, crisp storybook fox with clear white chest/tail markings and dark stockings walks naturally uphill inside the frame and pauses with a clear ~30° upturned gaze at 2.7s/3.6s under a warm golden lantern halo balanced diagonally by a crescent moon and indigo-to-coral dusk sky. However, the fox's orange coat is already brightly lit during the unlit dusk frames (0.5s/1.5s) which softens the 2.7s lamp reveal contrast, the horizon ridge uses repetitive comb-like triangle trees, and a small grey shadow smudge appears just in front of the fox's forelegs at 2.7s/3.6s."
+    },
+    "CAND-B": {
+      "visual_craft": 77,
+      "fox_legibility": 62,
+      "lamp_reveal_impact": 88,
+      "composition_atmosphere": 73,
+      "overall": 72,
+      "reason": "The curved swan-neck hanging lantern delivers an evocative reveal at t=2.7s/3.6s, casting a bright amber bloom that turns nearby falling snowflakes golden, adds warm rim light down the post, and transforms the upturned fox from dark twilight brown (1.5s) into glowing orange. At t=0.5s the fox's rear torso and tail are clipped off by the left frame border, and the fox's small scale relative to the tall lamppost compresses its short legs and silhouette details."
+    },
+    "CAND-C": {
+      "visual_craft": 92,
+      "fox_legibility": 86,
+      "lamp_reveal_impact": 95,
+      "composition_atmosphere": 94,
+      "overall": 92,
+      "reason": "Delivers the strongest storybook atmosphere and lighting arc: a graceful, fully framed fox walks uphill in dark wintry twilight (t=0.5s/1.5s) against an organic multi-layered pine forest with soft foreground snow bokeh before the lantern ignites at 2.7s/3.6s to bathe both the snow crest and upturned fox in rich golden-amber light. The main visual flaw is low figure-ground luminance contrast at t=0.5s and 1.5s, where the shadowed russet fox nearly merges into the dark evergreen silhouettes behind its upper back save for a faint cool rim outline."
+    },
+    "CAND-D": {
+      "visual_craft": 68,
+      "fox_legibility": 75,
+      "lamp_reveal_impact": 46,
+      "composition_atmosphere": 60,
+      "overall": 60,
+      "reason": "The fox shows appealing proportions, smooth shading, natural uphill trotting at t=1.5s, and an expressive upward head tilt toward the lantern at 2.7s/3.6s. However, the fox's tail is clipped by the left frame edge at t=0.5s, blotchy out-of-focus snow blobs clutter the lower foreground, and the overly bright pastel periwinkle sky and pale snow at 0.5s/1.5s wash out the yellow light cone and snow illumination at 2.7s/3.6s."
+    },
+    "CAND-E": {
+      "visual_craft": 86,
+      "fox_legibility": 79,
+      "lamp_reveal_impact": 91,
+      "composition_atmosphere": 85,
+      "overall": 84,
+      "reason": "Flanking pine clusters and a vignetted midnight-to-mauve sky frame a detailed snow-capped four-pane lantern whose golden glow at t=2.7s/3.6s lights up nearby snowflakes, warms the snow crest, and shifts the steeply upturned fox from cool russet shadow (1.5s) to bright warm orange. At t=0.5s the fox's bushy tail is clipped off by the left frame edge, a heavy dark oval sticker-like shadow sits under its paws at 0.5s/1.5s, and the upturned head/neck geometry at 2.7s/3.6s is slightly blocky."
+    },
+    "CAND-F": {
+      "visual_craft": 62,
+      "fox_legibility": 48,
+      "lamp_reveal_impact": 70,
+      "composition_atmosphere": 56,
+      "overall": 56,
+      "reason": "The tall swan-neck streetlamp creates strong dark-to-light contrast from t=0.5s/1.5s to 2.7s/3.6s, illuminating the small upturned fox in warm orange against the dark starry sky. At t=0.5s and 1.5s the dark maroon-brown fox nearly disappears against the equally dark barren navy hill behind it (with its tail touching the left border at 0.5s), while at 2.7s/3.6s the spindly tall post dwarfs the fox and produces an overexposed cream-white hotspot on the snow."
+    },
+    "CAND-G": {
+      "visual_craft": 72,
+      "fox_legibility": 80,
+      "lamp_reveal_impact": 76,
+      "composition_atmosphere": 75,
+      "overall": 75,
+      "reason": "The fox stays completely inside the frame from t=0.5s through 3.6s with clear figure-ground separation against the open central valley and indigo-to-rose dusk sky, walking steadily to the mullioned lantern and tilting its head up into the downward light cone at 2.7s/3.6s. Visual craft is held back by rigid, identical sawtooth triangle rows for the left/right treelines, a stiff boxy stick-legged fox design, and an abrupt horizontal white-gold oval stamped onto the snow base at 2.7s/3.6s rather than contouring naturally under the fox."
+    },
+    "CAND-H": {
+      "visual_craft": 42,
+      "fox_legibility": 56,
+      "lamp_reveal_impact": 63,
+      "composition_atmosphere": 50,
+      "overall": 50,
+      "reason": "The snow-capped four-pane lantern switches cleanly from unlit twilight (t=0.5s/1.5s) to a warm yellow glow at 2.7s/3.6s that shifts the cartoon fox from muted brown to bright orange with a slight upward gaze. However, a visible horizontal sky-gradient seam artifact cuts across panels 1.5s, 2.7s, and 3.6s at lamp-top height, the rear half of the fox is severely clipped off the left frame edge at 0.5s, and repetitive sawtooth pines plus a flat disc foot-shadow weaken visual polish."
+    },
+    "CAND-I": {
+      "visual_craft": 54,
+      "fox_legibility": 28,
+      "lamp_reveal_impact": 58,
+      "composition_atmosphere": 48,
+      "overall": 42,
+      "reason": "The deep night sky with subtle violet horizon glow and layered snowdrifts sets a moody nocturnal palette, and the lantern ignites cleanly at t=2.7s/3.6s with a warm amber halo and golden pool on the snowbank. Fox legibility fails severely across all four frames: at t=0.5s and 1.5s the dark brown fox is nearly invisible against the near-black mountain ridge (fringed with thin bristle-like tree spikes), and even at 2.7s/3.6s the fox remains dimly shadowed with a small, indistinct, nearly earless silhouette."
+    }
+  },
+  "ranking": [
+    "CAND-C",
+    "CAND-A",
+    "CAND-E",
+    "CAND-G",
+    "CAND-B",
+    "CAND-D",
+    "CAND-F",
+    "CAND-H",
+    "CAND-I"
+  ]
+}

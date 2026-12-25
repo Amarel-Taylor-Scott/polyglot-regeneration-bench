@@ -1,0 +1,88 @@
+{
+  "judge_family": "Gemini Helium (High)",
+  "candidates": {
+    "CAND-A": {
+      "visual_craft": 79,
+      "fox_legibility": 89,
+      "lamp_reveal_impact": 76,
+      "composition_atmosphere": 84,
+      "overall": 80,
+      "reason": "Best immediate fox legibility with the full fox cleanly inside the frame at t=0.5s, balanced by a crescent moon and warm navy-to-rose twilight gradient that shifts to a broad golden snow glow at t=2.7s/3.6s. However, the fox is already fully bright saturated orange in the unlit t=0.5s/1.5s frames (reducing lighting-reveal realism), its legs merge into blocky dark boot shapes at t=2.7s/3.6s gazing slightly below the lantern head, the ridge trees are sparse uniform spikes, and an odd grey highlight patch sits at the lamp base."
+    },
+    "CAND-B": {
+      "visual_craft": 60,
+      "fox_legibility": 58,
+      "lamp_reveal_impact": 69,
+      "composition_atmosphere": 62,
+      "overall": 59,
+      "reason": "Features a charming curved swan-neck lamppost with warm rim light and nearby snowflakes catching golden warmth at t=2.7s/3.6s, alongside a clear dark-to-orange lighting transition on the fox. Visual flaws drag it down: the fox is heavily clipped at the left border at t=0.5s and stays very tiny and slightly cramped/stubby at t=2.7s/3.6s, the sky snowfall forms noisy sharp white clumps, the lantern bloom blows out the hanging glass housing into a fuzzy orb, and the golden pool on the snow is noticeably weak."
+    },
+    "CAND-C": {
+      "visual_craft": 88,
+      "fox_legibility": 84,
+      "lamp_reveal_impact": 92,
+      "composition_atmosphere": 89,
+      "overall": 89,
+      "reason": "Delivers the strongest overall balance with silky anti-aliased snow, multi-depth bokeh snowfall, crisp lantern mullions preserved inside the warm amber glow, and a convincing dusk-to-gold reveal that turns both the cool snow and the shadowed rust fox (fully in frame at t=0.5s) into glowing warm light with a clear upturned gaze at t=2.7s/3.6s. Its only minor flaws are that the shadowed fox sits at somewhat low contrast against the dark spruce treeline at t=0.5s/1.5s and the sky lacks a subtle twilight horizon accent."
+    },
+    "CAND-D": {
+      "visual_craft": 62,
+      "fox_legibility": 66,
+      "lamp_reveal_impact": 31,
+      "composition_atmosphere": 52,
+      "overall": 45,
+      "reason": "Shows a gentle pastel storybook style with smooth mottled snow, a sweet clear upturned gaze at t=2.7s/3.6s, and neat soft diagonal light cones from the lantern. It scores lowest on the brief because the pale periwinkle sky and bright snow look daylit rather than unlit dusk at t=0.5s/1.5s, leaving almost no dramatic warm-glow transformation on either the fox or snow, while the fox is clipped halfway off the left edge at t=0.5s and dense tiny snow specks resemble static."
+    },
+    "CAND-E": {
+      "visual_craft": 70,
+      "fox_legibility": 71,
+      "lamp_reveal_impact": 79,
+      "composition_atmosphere": 74,
+      "overall": 71,
+      "reason": "Offers cozy storybook charm with snow-capped evergreen clusters, snowflakes warming gold near the lantern, a crisp dark-to-orange lighting transition on the fox, and an eager upturned head already readable at t=1.5s and clearly raised at t=2.7s/3.6s. It is held back by the fox being cropped at the left edge at t=0.5s, a slightly bumpy/aliased scalloped edge along the snow mound crest, somewhat clumpy snow distribution, a pointy/beaky snout silhouette, and a slightly muddy beige haze around the lantern halo."
+    },
+    "CAND-F": {
+      "visual_craft": 91,
+      "fox_legibility": 72,
+      "lamp_reveal_impact": 94,
+      "composition_atmosphere": 92,
+      "overall": 86,
+      "reason": "Stands out with ultra-clean minimalist craft, delicate uncluttered snowfall, a sleek swan-neck hanging lamp casting a stunning volumetric downward golden cone, a radiant warm snow pool, and the most graceful rim-lit fox silhouette gazing straight up at t=2.7s/3.6s. Its main drawbacks are that the fox is quite small and very dark against the dark hillside at t=0.5s/1.5s (making it hard to spot unlit), the snow pool peak verges on slightly overexposed white-cream, and the distant ridge silhouette is comparatively plain."
+    },
+    "CAND-G": {
+      "visual_craft": 64,
+      "fox_legibility": 77,
+      "lamp_reveal_impact": 72,
+      "composition_atmosphere": 66,
+      "overall": 66,
+      "reason": "Maintains clear fox legibility across all four timestamps (fully inside the frame at t=0.5s with a crisp upturned gaze at t=2.7s/3.6s), paired with a pleasing navy-to-rose dusk gradient, crisp lantern panes, and a bright warm cream oval on the snow. However, the horizon trees form stiff picket-fence rows of identical triangles, the flat-vector fox looks somewhat boxy and rigid, the vertical light beam looks narrow and mechanical beside the pole, and the snowfall dots feel uniform and flat."
+    },
+    "CAND-H": {
+      "visual_craft": 50,
+      "fox_legibility": 53,
+      "lamp_reveal_impact": 61,
+      "composition_atmosphere": 56,
+      "overall": 51,
+      "reason": "Pairs a pleasant purple-blue dusk horizon with an honest dark-to-orange lighting response and clear upturned fox gaze once it reaches the lantern at t=2.7s/3.6s. It suffers from severe left-edge clipping at t=0.5s (only ears and snout peeking in), distracting heavy clumpy polka-dot snowfall across the sky, an awkward flat dark oval shadow disc beneath the fox from t=1.5s onward, a slightly rough snow-crest boundary, and a noticeably milder, paler lamp glow."
+    },
+    "CAND-I": {
+      "visual_craft": 90,
+      "fox_legibility": 54,
+      "lamp_reveal_impact": 85,
+      "composition_atmosphere": 87,
+      "overall": 75,
+      "reason": "Achieves the richest landscape depth and painterly craft in the set, with misty purple twilight glow, layered dark rounded mountains, delicate curved treeline, dual foreground snow drifts, restrained bokeh snowfall, and a buttery golden-peach light pool wrapping softly across the snow at t=2.7s/3.6s. Its clear weakness is the fox, which is tiny and nearly camouflaged against the dark hills at t=0.5s/1.5s, appears slightly tucked or sunken into the snow crest without distinct standing legs, and stays fairly dim reddish-brown even when illuminated."
+    }
+  },
+  "ranking": [
+    "CAND-C",
+    "CAND-F",
+    "CAND-A",
+    "CAND-I",
+    "CAND-E",
+    "CAND-G",
+    "CAND-B",
+    "CAND-H",
+    "CAND-D"
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "schema_id": "urn:universal:grid:polyglot_regeneration_bench:v1",
+  "grid_id": "polyglot_regeneration_bench.node_grid.v1",
+  "generation": 1,
+  "created_date": "2026-12-25",
+  "ledger_transitions": {
+    "represented": ["applicable"],
+    "applicable": ["proposed"],
+    "proposed": ["dispatched"],
+    "dispatched": ["evaluated"],
+    "evaluated": ["verified", "proposed"],
+    "verified": ["promoted"],
+    "promoted": []
+  },
+  "active_cell_id": "single_factor_sweep_v1",
+  "cells": {
+    "single_factor_sweep_v1": {
+      "state": "verified",
+      "expected_cell_count": 9,
+      "expected_pair_count": 36,
+      "expected_judge_count": 2,
+      "video_width": 540,
+      "video_height": 960,
+      "video_fps": 24,
+      "video_duration_seconds": 4,
+      "video_total_frames": 96,
+      "histogram_bins": 32,
+      "min_confidence": 0.0,
+      "max_confidence": 100.0,
+      "divergence_weights": {
+        "luma_delta_weight": 0.20,
+        "chroma_delta_weight": 0.25,
+        "entropy_delta_weight": 0.20,
+        "motion_delta_weight": 0.20,
+        "histogram_l1_weight": 0.15
+      }
+    }
+  },
+  "parameter_bounds": {
+    "expected_cell_count": {"type": "integer_range", "low": 2, "high": 64, "auto_expand_step": 9},
+    "expected_pair_count": {"type": "integer_range", "low": 1, "high": 2016, "auto_expand_step": 36},
+    "expected_judge_count": {"type": "integer_range", "low": 2, "high": 16, "auto_expand_step": 2},
+    "video_width": {"type": "integer_range", "low": 270, "high": 1080, "auto_expand_step": 270},
+    "video_height": {"type": "integer_range", "low": 480, "high": 1920, "auto_expand_step": 480},
+    "video_fps": {"type": "integer_range", "low": 12, "high": 60, "auto_expand_step": 6},
+    "video_duration_seconds": {"type": "integer_range", "low": 2, "high": 60, "auto_expand_step": 2},
+    "histogram_bins": {"type": "integer_range", "low": 8, "high": 128, "auto_expand_step": 16}
+  },
+  "runtime_constants": {
+    "json_indent": 2,
+    "byte_max_value": 255.0,
+    "max_chroma_delta": 255.0,
+    "max_entropy_bits": 5.0,
+    "max_motion_delta": 40.0,
+    "max_l1_hist": 2.0,
+    "percent_scale": 100.0,
+    "base_divergence_confidence": 85.0,
+    "confidence_boost_per_signal": 3.0,
+    "decimal_precision": 2,
+    "spearman_precision": 3,
+    "metric_precision": 4,
+    "rank_midpoint_divisor": 2.0,
+    "float_tolerance": 1e-6,
+    "shuffle_seed": 20261225,
+    "em_dash_codepoint": 8212,
+    "baseline_model": "flash",
+    "baseline_human_lang": "en",
+    "baseline_prog_lang": "python",
+    "axis_names": {
+      "pure_human_lang": "pure_human_lang",
+      "pure_prog_lang": "pure_prog_lang",
+      "pure_model_family": "pure_model_family",
+      "multi_axis": "multi_axis"
+    },
+    "axis_order": [
+      "pure_prog_lang",
+      "pure_human_lang",
+      "pure_model_family",
+      "multi_axis"
+    ],
+    "axis_labels": {
+      "pure_prog_lang": "Pure Programming Language",
+      "pure_human_lang": "Pure Human Language",
+      "pure_model_family": "Pure Model Family",
+      "multi_axis": "Multi-Axis (2+ factors)"
+    },
+    "artifact_paths": {
+      "sweep_receipt": "results/stochastic_sweep_receipt.json",
+      "blind_key": "results/blind_judge/blind_key.json",
+      "unblinded_leaderboard": "results/blind_judge/unblinded_leaderboard.json",
+      "judge_carbon": "results/blind_judge/judge_carbon.json",
+      "judge_helium": "results/blind_judge/judge_helium.json",
+      "master_comparison_png": "assets/MASTER_STOCHASTIC_SWEEP_COMPARISON.png",
+      "blind_board_png": "assets/BLIND_BOARD_ALL.png"
+    },
+    "hygiene_scan_extensions": [
+      ".py",
+      ".cpp",
+      ".js",
+      ".json",
+      ".jsonl",
+      ".md",
+      ".txt",
+      ".toml"
+    ],
+    "hygiene_skip_dirs": [
+      ".git",
+      "__pycache__",
+      ".pytest_cache",
+      "build",
+      "dist"
+    ],
+    "hygiene_forbidden_patterns": {
+      "local_home_path": "/home/[a-zA-Z0-9_.-]+",
+      "aws_access_key": "AKIA[0-9A-Z]{16}",
+      "openai_api_key": "sk-[A-Za-z0-9]{20,}",
+      "github_pat": "ghp_[A-Za-z0-9]{20,}",
+      "google_api_key": "AIza[0-9A-Za-z_-]{35}",
+      "private_key_block": "-----BEGIN [A-Z ]*PRIVATE KEY-----",
+      "email_address": "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}",
+      "us_phone_number": "\\b\\d{3}[-.\\s]\\d{3}[-.\\s]\\d{4}\\b"
+    }
+  },
+  "axes": {
+    "human_languages": ["en", "ja", "es", "zh-CN", "de"],
+    "programming_languages": ["python", "cpp17", "nodejs_svg"],
+    "model_families": ["flash", "Gemini Carbon (Medium)", "Gemini Helium (Medium)"],
+    "judge_families": ["Gemini Carbon (High)", "Gemini Helium (High)"]
+  },
+  "study_cells": [
+    {"cell_id": "S01_en_py_flash", "model": "flash", "human_lang": "en", "prog_lang": "python", "group": "baseline", "source_file": "implementations/cells/S01_en_py_flash/gen.py"},
+    {"cell_id": "S02_ja_py_flash", "model": "flash", "human_lang": "ja", "prog_lang": "python", "group": "human_lang", "source_file": "implementations/cells/S02_ja_py_flash/gen.py"},
+    {"cell_id": "S03_es_py_flash", "model": "flash", "human_lang": "es", "prog_lang": "python", "group": "human_lang", "source_file": "implementations/cells/S03_es_py_flash/gen.py"},
+    {"cell_id": "S04_zh_py_flash", "model": "flash", "human_lang": "zh-CN", "prog_lang": "python", "group": "human_lang", "source_file": "implementations/cells/S04_zh_py_flash/gen.py"},
+    {"cell_id": "S05_de_py_flash", "model": "flash", "human_lang": "de", "prog_lang": "python", "group": "human_lang", "source_file": "implementations/cells/S05_de_py_flash/gen.py"},
+    {"cell_id": "S06_en_cpp_flash", "model": "flash", "human_lang": "en", "prog_lang": "cpp17", "group": "prog_lang", "source_file": "implementations/cells/S06_en_cpp_flash/gen.cpp"},
+    {"cell_id": "S07_en_node_flash", "model": "flash", "human_lang": "en", "prog_lang": "nodejs_svg", "group": "prog_lang", "source_file": "implementations/cells/S07_en_node_flash/gen.js"},
+    {"cell_id": "S08_en_py_carbon", "model": "Gemini Carbon (Medium)", "human_lang": "en", "prog_lang": "python", "group": "model_family", "source_file": "implementations/cells/S08_en_py_carbon/gen.py"},
+    {"cell_id": "S09_en_py_helium", "model": "Gemini Helium (Medium)", "human_lang": "en", "prog_lang": "python", "group": "model_family", "source_file": "implementations/cells/S09_en_py_helium/gen.py"}
+  ]
+}

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+.venv/
+venv/
+implementations/cells/*/out.mp4
+implementations/cells/*/contact.png
+implementations/cells/*/gen
+implementations/cells/*/_tmp*
+implementations/cells/*/_temp*
+implementations/cells/*/.tmp*

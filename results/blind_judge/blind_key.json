@@ -1,0 +1,83 @@
+[
+  {
+    "blind_code": "CAND-A",
+    "cell_id": "S04_zh_py_flash",
+    "model": "flash",
+    "human_lang": "zh-CN",
+    "prog_lang": "python",
+    "objective_quality_conf": 48.71,
+    "card_png": "assets/blind_cards/CAND-A.png"
+  },
+  {
+    "blind_code": "CAND-B",
+    "cell_id": "S01_en_py_flash",
+    "model": "flash",
+    "human_lang": "en",
+    "prog_lang": "python",
+    "objective_quality_conf": 49.04,
+    "card_png": "assets/blind_cards/CAND-B.png"
+  },
+  {
+    "blind_code": "CAND-C",
+    "cell_id": "S05_de_py_flash",
+    "model": "flash",
+    "human_lang": "de",
+    "prog_lang": "python",
+    "objective_quality_conf": 42.58,
+    "card_png": "assets/blind_cards/CAND-C.png"
+  },
+  {
+    "blind_code": "CAND-D",
+    "cell_id": "S06_en_cpp_flash",
+    "model": "flash",
+    "human_lang": "en",
+    "prog_lang": "cpp17",
+    "objective_quality_conf": 42.18,
+    "card_png": "assets/blind_cards/CAND-D.png"
+  },
+  {
+    "blind_code": "CAND-E",
+    "cell_id": "S09_en_py_helium",
+    "model": "Gemini Helium (Medium)",
+    "human_lang": "en",
+    "prog_lang": "python",
+    "objective_quality_conf": 49.11,
+    "card_png": "assets/blind_cards/CAND-E.png"
+  },
+  {
+    "blind_code": "CAND-F",
+    "cell_id": "S08_en_py_carbon",
+    "model": "Gemini Carbon (Medium)",
+    "human_lang": "en",
+    "prog_lang": "python",
+    "objective_quality_conf": 50.94,
+    "card_png": "assets/blind_cards/CAND-F.png"
+  },
+  {
+    "blind_code": "CAND-G",
+    "cell_id": "S03_es_py_flash",
+    "model": "flash",
+    "human_lang": "es",
+    "prog_lang": "python",
+    "objective_quality_conf": 47.3,
+    "card_png": "assets/blind_cards/CAND-G.png"
+  },
+  {
+    "blind_code": "CAND-H",
+    "cell_id": "S02_ja_py_flash",
+    "model": "flash",
+    "human_lang": "ja",
+    "prog_lang": "python",
+    "objective_quality_conf": 49.07,
+    "card_png": "assets/blind_cards/CAND-H.png"
+  },
+  {
+    "blind_code": "CAND-I",
+    "cell_id": "S07_en_node_flash",
+    "model": "flash",
+    "human_lang": "en",
+    "prog_lang": "nodejs_svg",
+    "objective_quality_conf": 39.03,
+    "card_png": "assets/blind_cards/CAND-I.png"
+  }
+]
